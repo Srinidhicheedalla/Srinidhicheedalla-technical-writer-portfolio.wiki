@@ -1,4 +1,3 @@
-# Home
 
 Welcome to my Technical Writing Portfolio Wiki.
 
@@ -18,14 +17,14 @@ EverAfter Matrimony is a practical documentation project created using Docusauru
 
 The documentation website includes the following sections:
 
-- Getting Started:Introduces the application and provides basic guidance for new users.
-- Account Management:Explains registration, login, and password recovery.
-- User Guides:Provides step-by-step instructions for common application tasks.
-- Help & Support:Provides frequently asked questions and helpful information.
+- Getting Started: Introduces the application and provides basic guidance for new users.
+- Account Management: Explains registration, login, and password recovery.
+- User Guides: Provides step-by-step instructions for common application tasks.
+- Help & Support: Provides frequently asked questions and helpful information.
 
 The project also includes installation instructions, release notes, sprint documentation, Markdown and MDX examples, and an API reference in its documentation work.
 
-Project links:
+##Project links:
 
 - [[Explore the EverAfter Documentation Website](https://everafter-docs.vercel.app/)](https://everafter-docs.vercel.app/)
 - [[View the EverAfter GitHub Repository](https://github.com/Srinidhicheedalla/everafter-docs)](https://github.com/Srinidhicheedalla/everafter-docs)
