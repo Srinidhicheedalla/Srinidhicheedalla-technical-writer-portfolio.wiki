@@ -24,7 +24,7 @@ The documentation website includes the following sections:
 
 The project also includes installation instructions, release notes, sprint documentation, Markdown and MDX examples, and an API reference in its documentation work.
 
-##Project links:
+###Project links:
 
 - [[Explore the EverAfter Documentation Website](https://everafter-docs.vercel.app/)](https://everafter-docs.vercel.app/)
 - [[View the EverAfter GitHub Repository](https://github.com/Srinidhicheedalla/everafter-docs)](https://github.com/Srinidhicheedalla/everafter-docs)
